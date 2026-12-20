@@ -1,0 +1,23 @@
+{
+  "name": "jkbose-helper-desktop",
+  "version": "1.0.0",
+  "description": "JKBose Helper",
+  "main": "main.js",
+  "author": "Rather Aabid",
+  "scripts": {
+    "build": "electron-builder --win --publish never"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "com.jkbose.helper.desktop",
+    "productName": "JKBose Helper",
+    "files": ["main.js"],
+    "win": {
+      "target": "nsis",
+      "artifactName": "JKBose-Helper-Setup.exe"
+    }
+  }
+}
